@@ -1,0 +1,86 @@
+VAEEDOF_DISC:
+    mean: 0
+    std: 1
+    patch_size: 512
+    overlap: 128
+    model: weights/VAEEDOF_DISC
+    batch_size: 16
+
+VAEDOF_SHAKE:
+    mean: 0
+    std: 1
+    patch_size: 512
+    overlap: 128
+    model: weights/VAEDOF_SHAKE
+    batch_size: 16
+
+VAEEDOF_DISC_137k:
+    mean: 0
+    std: 1
+    patch_size: 512
+    overlap: 128
+    model: weights/VAEEDOF_DISC_137k
+    batch_size: 16
+
+VAEEDOF_DISC_166k:
+    mean: 0
+    std: 1
+    patch_size: 512
+    overlap: 128
+    model: weights/VAEEDOF_DISC_166k
+    batch_size: 16
+
+
+VAEEDOF_DISC_2_Steps:
+    mean: 0
+    std: 1
+    patch_size: 512
+    overlap: 128
+    model: weights/VAEEDOF_DISC_2_Steps
+    batch_size: 16
+
+MFIF_GAN:
+    mean: 0
+    std: 1
+    patch_size: 256
+    overlap: 64
+    model: weights/MFIF_GAN
+
+DB_MFIF:
+    mean: 0
+    std: 1
+    patch_size: 512
+    overlap: 128
+    model: weights/DB_MFIF
+    batch_size: 10
+
+GACN:
+    mean: 0
+    std: 1
+    patch_size: 256
+    overlap: 64
+    model: weights/GACN
+    batch_size: 16
+
+SESFuse:
+    mean: 0
+    std: 1
+    patch_size: 256
+    overlap: 64
+    model: weights/SESFuse
+    batch_size: 16
+
+MSI_DTrans:
+    mean: 0
+    std: 1
+    patch_size: 256
+    overlap: 0
+    model: weights/MSI_DTrans
+    batch_size: 64
+
+SwinFusion:
+    mean: 0
+    std: 1
+    patch_size: 128
+    overlap: 32
+    model: weights/SwinFusion
