@@ -29,6 +29,31 @@ pip install -r requirements.txt
 
 ---
 
+🤗 Pretrained Model on Hugging Face
+
+You can download our model and models used for comparison at:
+
+🔗 [https://huggingface.co/your-username/vaedof](https://huggingface.co/MalumaDev/VAEAEDOF)
+
+
+---
+
+📄 Citation
+
+If you use VAEEDOF in your research, please cite the following paper:
+
+```
+@inproceedings{yourname2025vaedof,
+  title     = {VAEEDOF: Extended Depth of Field with Variational Autoencoders},
+  author    = {Your Name and Collaborator Name},
+  booktitle = {Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)},
+  year      = {2025},
+  doi       = {10.1234/cvpr.2025.vaedof}
+}
+```
+
+---
+
 ## 📬 Contact
 
 For questions or contributions, feel free to open an issue or a pull request.
