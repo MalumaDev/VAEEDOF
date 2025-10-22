@@ -43,12 +43,8 @@ You can download our model and models used for comparison at:
 If you use VAEEDOF in your research, please cite the following paper:
 
 ```
-@inproceedings{yourname2025vaedof,
-  title     = {VAEEDOF: Extended Depth of Field with Variational Autoencoders},
-  author    = {Your Name and Collaborator Name},
-  booktitle = {Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)},
-  year      = {2025},
-  doi       = {10.1234/cvpr.2025.vaedof}
+@inproceedings{
+
 }
 ```
 
