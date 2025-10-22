@@ -1,0 +1,29 @@
+train:
+  path: "dataset/data/headquarter_dataset/original"
+  klass: "EDOFFolderDataset"
+  shuffle: True
+  mean: [0., 0., 0.] #[0.4488, 0.4371, 0.4040] #[0.5, 0.5, 0.5]
+  std: [1., 1., 1.] #[0.5, 0.5, 0.5]
+  tfms:
+    RandomHorizontalFlip:
+    RandomVerticalFlip:
+    RandomShortestSizeV2:
+      min_size: 257
+    RandomCrop:
+      size: 256
+
+eval:
+  path: "dataset/data/headquarter_dataset/original"
+  shuffle: False
+  klass: "EDOFFolderDataset"
+  mean: [0., 0., 0.] #[0.4488, 0.4371, 0.4040]  #[0.5, 0.5, 0.5]
+  std: [1., 1., 1.] #[0.5, 0.5, 0.5]
+  tfms:
+    RandomResizedCrop:
+      size: 512
+      scale: 
+        - 1.
+        - 1.
+      ratio: 
+        - 1.
+        - 1.

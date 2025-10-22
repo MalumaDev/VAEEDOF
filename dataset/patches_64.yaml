@@ -1,0 +1,32 @@
+train:
+  path: "dataset/df2k_ost/train_original"
+  shuffle: True
+  mean: [0., 0., 0.] #[0.4488, 0.4371, 0.4040] #[0.5, 0.5, 0.5]
+  std: [1., 1., 1.] #[0.5, 0.5, 0.5]
+  tfms:
+    RandomHorizontalFlip:
+    RandomVerticalFlip:
+    RandomResizedCrop:
+      size: 64
+      scale: 
+        - 0.25
+        - 1.0
+      ratio: 
+        - 1.
+        - 1.
+    
+
+eval:
+  path: "dataset/df2k_ost/eval"
+  shuffle: False
+  mean: [0., 0., 0.] #[0.5, 0.5, 0.5]
+  std: [1., 1., 1.] #[0.5, 0.5, 0.5]
+  tfms:
+    RandomResizedCrop:
+      size: 64
+      scale: 
+        - 1.
+        - 1.
+      ratio: 
+        - 1.
+        - 1.

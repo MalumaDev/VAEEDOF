@@ -1,0 +1,42 @@
+train:
+  path: "dataset/data/headquarter_dataset/patches_1024"
+  synt_path: "dataset/data/df2k_ost/train_original"
+  # exclude_files: "dataset/data/headquarter_dataset/exclude.json"
+  klass: "EDOFCombinedDataset"
+  shuffle: True
+  mean: [0.485, 0.456, 0.406] #[0.4488, 0.4371, 0.4040] #[0.5, 0.5, 0.5]
+  std: [0.229, 0.224, 0.225] #[0.5, 0.5, 0.5]
+  meta:
+    # same_lenght: true
+    objs_folder: "dataset/data/synthetic/AIM/transparent"
+    random_DOF: 0.
+
+  tfms:
+    RandomHorizontalFlip:
+    RandomVerticalFlip:
+    ColorJitter:
+      brightness: 0.2
+      saturation: 0.2
+      contrast: 0.2
+      hue: 0.5
+      # p: 0.5
+    RandomShortestSizeV2:
+      min_size: 225
+    RandomCrop:
+      size: 224
+
+eval:
+  synt_path: "dataset/data/df2k_ost/eval"
+  shuffle: False
+  klass: "EDOFCombinedDataset"
+  mean: [0.485, 0.456, 0.406] #[0.4488, 0.4371, 0.4040] #[0.5, 0.5, 0.5]
+  std: [0.229, 0.224, 0.225] #[0.5, 0.5, 0.5]
+  tfms:
+    RandomResizedCrop:
+      size: 448
+      scale:
+        - 1.
+        - 1.
+      ratio:
+        - 1.
+        - 1.

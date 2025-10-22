@@ -1,0 +1,45 @@
+train:
+  path:
+    [
+      "dataset/data/p_renders",
+    ]
+  # synt_path: "dataset/data/df2k_ost/train_original"
+  # exclude_files: "dataset/data/headquarter_dataset/exclude.json"
+  klass: "EDOFFolder2Dataset"
+  max_n: 7
+  shuffle: True
+  mean: [0., 0., 0.] #[0.4488, 0.4371, 0.4040] #[0.5, 0.5, 0.5]
+  std: [1., 1., 1.] #[0.5, 0.5, 0.5]
+
+  tfms:
+    # ColorJitter:
+    #   is_kornia: True
+    #   brightness: 0.2
+    #   saturation: 0.2
+    #   contrast: 0.2
+    #   hue: 0.5
+    #   p: 0.9
+    RandomShortestSizeV2:
+      min_size: 257
+    RandomCrop:
+      size: 256
+    RandomHorizontalFlip:
+    RandomVerticalFlip:
+
+eval:
+  path: ["dataset/data/headquarter_dataset/eval_patches_1024"]
+  synt_path: "dataset/data/df2k_ost/eval"
+  shuffle: False
+  max_n: 6
+  klass: "EDOFCombinedDataset"
+  mean: [0., 0., 0.] #[0.4488, 0.4371, 0.4040]  #[0.5, 0.5, 0.5]
+  std: [1., 1., 1.] #[0.5, 0.5, 0.5]
+  tfms:
+    RandomResizedCrop:
+      size: 512
+      scale:
+        - 1.
+        - 1.
+      ratio:
+        - 1.
+        - 1.

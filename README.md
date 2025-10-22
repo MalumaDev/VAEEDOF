@@ -1,0 +1,34 @@
+
+# 🧠 VAEDOF: Extended Depth of Field with Variational Autoencoders
+
+This repository contains code for training and evaluating **VAEEDOF**, a Variational Autoencoder-based model for generating extended depth of field (EDOF) images.
+
+## 🚀 Running the Experiment (VAEEDOF)
+
+To launch the experiment using multiple GPUs:
+
+```bash
+accelerate launch \
+  --config_file accelerate_configs/2_gpus.config \
+  --gpu_ids 1,2 \
+  main.py --config configs/VAEEDOF.yaml
+```
+
+✅ You can modify any parameters — including model architecture, training settings, or dataset paths — directly in the YAML config file.
+
+---
+
+
+## 📦 Dependencies
+
+Install the required Python packages:
+
+```bash
+pip install -r requirements.txt
+```
+
+---
+
+## 📬 Contact
+
+For questions or contributions, feel free to open an issue or a pull request.

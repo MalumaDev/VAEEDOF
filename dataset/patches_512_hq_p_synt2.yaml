@@ -1,0 +1,55 @@
+train:
+  path:
+    [
+      "dataset/data/headquarter_dataset/patches_1024",
+      "dataset/data/synthetic_p/patches_1024",
+    ]
+  synt_path: "dataset/data/df2k_ost/train_original"
+  # exclude_files: "dataset/data/headquarter_dataset/exclude.json"
+  klass: "EDOFCombinedDataset"
+  shuffle: True
+  mean: [0., 0., 0.] #[0.4488, 0.4371, 0.4040] #[0.5, 0.5, 0.5]
+  std: [1., 1., 1.] #[0.5, 0.5, 0.5]
+  # meta:
+  #   # same_lenght: true
+  #   objs_folder: "dataset/data/synthetic/AIM/transparent"
+  #   random_DOF: 0.
+
+  tfms:
+    CameraShakeCropTransform:
+      min_size: 512
+      max_translation: 10
+      max_rotation: 5
+      crop_size: 512
+      p: 0.5
+    RandomHorizontalFlip:
+    RandomVerticalFlip:
+    # ColorJitter:
+    #   brightness: 0.2
+    #   saturation: 0.2
+    #   contrast: 0.2
+    #   hue: 0.5
+    # p: 0.5
+
+eval:
+  path: ["dataset/data/headquarter_dataset/eval_patches_1024"]
+  synt_path: "dataset/data/df2k_ost/eval"
+  shuffle: False
+  klass: "EDOFCombinedDataset"
+  mean: [0., 0., 0.] #[0.4488, 0.4371, 0.4040]  #[0.5, 0.5, 0.5]
+  std: [1., 1., 1.] #[0.5, 0.5, 0.5]
+  tfms:
+    CameraShakeCropTransform:
+      min_size: 512
+      max_translation: 10
+      max_rotation: 5
+      crop_size: 512
+      p: 1
+    # RandomResizedCrop:
+    #   size: 512
+    #   scale:
+    #     - 1.
+    #     - 1.
+    #   ratio:
+    #     - 1.
+    #     - 1.

@@ -1,0 +1,33 @@
+**/.venv
+**/__pycache__
+dataset/*/
+models/16ch-vae/
+models/sd-vae-ft-mse/
+models/timm_vgg19.tv_in1k
+models/taesd3/
+*.safetensors
+outputs
+.hf_cache
+wandb
+**/tmp/
+results/
+
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+!.vscode/*.code-snippets
+
+# Local History for Visual Studio Code
+.history/
+
+# Built Visual Studio Code Extensions
+*.vsix
+dataset/headquarter_dataset
+results2
+SinSR
+gallery-dl
+models/dinov2_base_transformers/
+outputs2
+models/dc-ae-f32c32-sana-1.1-diffusers/

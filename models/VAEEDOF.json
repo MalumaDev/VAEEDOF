@@ -1,0 +1,16 @@
+{
+  "_class_name": "VAEEDOF",
+  "model_type": "vae-edof",
+  "_diffusers_version": "0.31.0",
+  "base_vae": "madebyollin/taesd3",
+  "decay": 0.9999,
+  "inv_gamma": 1.0,
+  "is_tiny_vae": true,
+  "min_decay": 0.0,
+  "n_images": 7,
+  "optimization_step": 166000,
+  "power": 0.6666666666666666,
+  "unet_config": "diffusion/unet2dtiny.json",
+  "update_after_step": 0,
+  "use_ema_warmup": false
+}

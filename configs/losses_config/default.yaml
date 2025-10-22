@@ -1,0 +1,37 @@
+HFLoss:
+   _class_name: HFLoss
+   loss_weight: 1.
+   kernel_size: 5
+   sigma: 0.5
+   phases:
+      - generator
+LabLoss:
+   _class_name: LabLoss
+   loss_weight: 1.
+   clip_value:
+      - 0.
+      - 1.
+   phases:
+      - generator
+MS_SSIMLoss:
+   _class_name: MS_SSIMLoss
+   loss_weight: 1.
+   phases:
+      - generator
+gen_loss:
+   _class_name: nn.MSELoss
+   loss_weight: 1
+   phases:
+      - generator
+tv_loss:
+   _class_name: TV_Loss
+   loss_weight: 1.
+   use_diff: true
+   phases:
+      - generator
+mean_std_loss:
+   _class_name: MeanStdLoss
+   loss_weight: 1
+   phases:
+      - generator
+
