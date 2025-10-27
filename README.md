@@ -43,8 +43,11 @@ You can download our model and models used for comparison at:
 If you use VAEEDOF in your research, please cite the following paper:
 
 ```
-@inproceedings{
-
+@article{piano2025addressing,
+  title={Addressing the Depth-of-Field Constraint: A New Paradigm for High Resolution Multi-Focus Image Fusion},
+  author={Piano, Luca and Huanwen, Peng and Bilcu, Radu Ciprian},
+  journal={arXiv preprint arXiv:2510.19581},
+  year={2025}
 }
 ```
 
